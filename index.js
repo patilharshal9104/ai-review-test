@@ -9,3 +9,9 @@ function multiply(a, b) {
 }
 
 console.log(multiply(10, 20, 30 ));
+
+function divide(a, b) {
+    return a / b;
+}
+
+console.log(multiply(10, 20,));
